@@ -32,7 +32,7 @@ This application keeps the following information:
 * Format
     * What format the file is in, e.g., STL or LYS.
 * Folder
-    * What folder a model is stored on your hard drive. I organize my models my artist which is why this value is entered with the artist
+    * What folder a model is stored on your hard drive. I organize my models by artist which is why this value is entered with the artist
 * Printed
     * True/False. Whether or not I have printed the model.
 
